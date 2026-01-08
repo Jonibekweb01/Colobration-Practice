@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #140c1f;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px;
+}
+
+
+.head {
+    /* position: fixed;
+    left: 0; right: 0; top: 0; bottom: 0; */
+    margin: 0 0 40px 0;
+    padding: 0;
+}
+
+.head_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.head_inner_left {
+    margin: 0;
+    padding: 0;
+}
+
+.head_inner_left_link_img {
+    width: 200px;
+    height: 100px;
+    margin: 0;
+    padding: 0;
+}
+
+.head_inner_center {
+    margin: 0;
+    padding: 0;
+}
+
+.head_inner_center_list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    margin: 0;
+    padding: 25px 50px;
+    background: linear-gradient(180deg, rgb(43, 33, 56) 0%, #140c1f 100%);
+    border-radius: 1px;
+}
+
+.head_inner_center_list_item {
+    margin: 0;
+    padding: 0;
+}
+
+.head_inner_center_list_item_link {
+    text-decoration: none;
+    color: rgb(177, 177, 177);
+}
+
+.head_inner_center_list_item_link_active {
+    text-decoration: none;
+    color: white;
+}
+
+.head_inner_right {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.head_inner_right_left {
+    margin: 0;
+    padding: 0;
+}
+
+.head_inner_right_left_link {
+    text-decoration: none;
+    background: linear-gradient(90deg, #a855f7, #d946ef);
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.head_inner_right_left_link::before,
+.head_inner_right_left_link::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2px;
+    height: 20px;
+    background-color: #a855f7;
+}
+
+.head_inner_right_left_link::before {
+    left: -8px;
+}
+
+.head_inner_right_left_link::after {
+    right: -8px;
+}
+
+.head_inner_right_left_link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 25px rgba(168, 85, 247, 0.4);
+}
+
+.head_inner_right_right_img {
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+}
